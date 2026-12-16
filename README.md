@@ -8,7 +8,7 @@
 [![Unduhan](https://img.shields.io/github/downloads/USERNAME/manz-netshare-releases/total?label=unduhan&color=1976D2)](https://github.com/USERNAME/manz-netshare-releases/releases)
 ![Android 8.0+](https://img.shields.io/badge/Android-8.0%2B-3DDC84)
 
-### [⬇️ Unduh APK terbaru](https://github.com/USERNAME/manz-netshare-releases/releases/latest/download/Netshare.apk)
+### [⬇️ Unduh APK terbaru](https://github.com/manz4vps/manz-netshare-releases/releases/latest/download/Netshare.apk)
 
 </div>
 
